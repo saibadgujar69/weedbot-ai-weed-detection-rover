@@ -24,8 +24,7 @@ Final-year AI & Data Science engineering project developed at **SNJB's Late Sau.
 ![Field Weed Sample](img%20(464).jpeg)
 ![Field Weed Sample](img%20(465).jpeg)
 ![Field Weed Sample](img%20(466).jpeg)
-- **Hardware Schematic Diagram:** [Schematic_Dig_Hardware -3.pdf](Schematic%20Dig%20Hardware%20-3.pdf) *(upload a `.png` screenshot of the schematic if you want it displayed inline as an image)*
-
+- **Hardware Schematic Diagram:** [Schematic_Dig_Hardware -3.pdf](Schematic%20Dig%20Hardware%20-3.pdf) 
 ## Repository Files
 - **App Interface:** `AppImg1.jpeg`, `AppImg2.jpeg`, `AppImg3.jpeg`
 - **Model Code:** `mobile_net.py`, `yolo v8.ipynb`
