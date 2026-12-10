@@ -1,6 +1,6 @@
 # Weed Detection and Target Killing System (WEEDBOT AI)
 
-Final-year AI & Data Science engineering project developed at **SNJB's Late Sau. Kantabai Bhavarlalji Jain College of Engineering, Chandwad** (2025–26), building an intelligent precision-agriculture rover that detects weeds in agricultural fields using computer vision and deep learning, supports remote monitoring and rover control via the **WEEDBOT AI** HUD, and executes targeted weed elimination.
+Final-year AI & Data Science engineering project developed, building an intelligent precision-agriculture rover that detects weeds in agricultural fields using computer vision and deep learning, supports remote monitoring and rover control via the **WEEDBOT AI** HUD, and executes targeted weed elimination.
 
 ## Detailed Project Overview
 - **Problem & Motivation:** Manual weeding is labor-intensive and costly, while blanket herbicide spraying increases expenses and harms crops, soil, and the environment. **WEEDBOT AI** addresses this by detecting weeds, locating targets, and supporting selective removal.
